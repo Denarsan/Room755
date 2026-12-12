@@ -4,7 +4,7 @@ Aturan baku + template untuk video Facebook Reels / YouTube Shorts bergaya peta 
 
 - `SKILL.md`: aturan lengkap (naskah, suara, tema, sampul, caption, ekspor HD, saran posting)
 - `template/`: proyek Remotion siap pakai (contoh: video Karl Bushby)
-- `Sampul-Facebook.png`, `Sampul-YouTube.png`, `contoh-caption-facebook.txt`: contoh hasil
+- `contoh/`: contoh hasil (sampul FB/YT, end-card, caption)
 
 ## Pakai di Mac
 ```bash
@@ -16,4 +16,4 @@ npm run export -- Judul   # video HD-upload + 2 sampul di folder out/
 ```
 
 ## Pakai dengan Claude
-Mulai sesi baru dengan repo ini, lalu minta: "Buat video Reels baru pakai preset reels-peta-fb, topik: ...".
+Mulai sesi baru dengan repo Room755, lalu minta: "Buat video Reels baru pakai preset reels-peta-fb, topik: ...".

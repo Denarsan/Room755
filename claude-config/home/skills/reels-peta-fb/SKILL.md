@@ -6,12 +6,13 @@ description: Preset baku untuk membuat video Facebook Reels / YouTube Shorts ber
 # Preset Reels Peta (tema "Karl Bushby")
 
 Aturan baku dari user. Ikuti semuanya kecuali user meminta lain untuk video tertentu.
-Template kode ada di repo `Denarsan/Room755`, folder `reels-preset/template/` (proyek Remotion lengkap dari video Karl Bushby). Kalau belum ada di komputer/sesi ini: `git clone --depth 1 https://github.com/Denarsan/Room755 ~/room755`, lalu salin `~/room755/reels-preset/template`.
+Template kode ada di repo `Denarsan/Room755`, folder `video-presets/reels-peta-fb/template/` (proyek Remotion lengkap dari video Karl Bushby). Kalau belum ada di sesi ini: `git clone --depth 1 https://github.com/Denarsan/Room755 ~/room755`, lalu salin `~/room755/video-presets/reels-peta-fb/template`.
+Contoh hasil (sampul, end-card, caption) ada di folder `contoh/` di sebelahnya.
 
 ## 1. Alur kerja
 1. Kalau topik belum ditentukan: beri **5 opsi singkat** (kisah nyata/fakta yang punya rute atau lokasi di peta), beri rekomendasi, **jangan langsung membuat video**.
 2. **Verifikasi fakta** dari minimal 2 sumber (Wikipedia + media). Catat angka, tanggal, dan rute. Kalau sumber berbeda, pakai angka yang aman ("±") dan sebutkan.
-3. Salin `reels-preset/template/` ke folder proyek baru, `npm install`, lalu jalankan `NODE_USE_ENV_PROXY=1 npx remotion browser ensure` di cloud.
+3. Salin `template/` (lihat lokasi di atas) ke folder proyek baru, `npm install`, lalu jalankan `NODE_USE_ENV_PROXY=1 npx remotion browser ensure` di cloud.
 4. Tulis naskah, buat suara (`scripts/make_vo.py`), lalu isi waypoint rute, negara, dan kartu fakta di `src/Bushby.tsx`.
 5. Cek hasil dengan still frame di awal, tengah, dan akhir, lalu perbaiki sendiri bila ada yang bertabrakan atau terpotong.
 6. Render dengan `bash scripts/export_hd.sh NamaVideo` (video HD + 2 sampul).
@@ -50,7 +51,7 @@ Template kode ada di repo `Denarsan/Room755`, folder `reels-preset/template/` (p
 - Caption karaoke di atas: Montserrat 900, putih, outline ink tebal, kata aktif kuning.
 - Kartu gaya neo-brutal: putih, border ink 6px, bayangan keras. Ada **badge TAHUN** yang berjalan, kartu fakta di momen penting, 3 kotak statistik di akhir, dan stiker punchline pink.
 - Baris kecil di atas: "Rute disederhanakan • Foto: <kredit>".
-- **End-card IKUTI (wajib, sudah ada di template)**: setelah punchline, layar meredup, muncul "KISAH NYATA BERIKUTNYA / jangan sampai ketinggalan!", tombol merah IKUTI + lonceng diklik kursor lalu menjadi DIIKUTI, dan ajakan "Tulis di komentar: kisah siapa yang mau dibahas?". Teks diatur di `END_CTA`. Untuk versi YouTube ganti tombol jadi SUBSCRIBE. Maksimal 2,5 detik supaya retensi tidak turun. Contoh: `contoh-endcard.png`.
+- **End-card IKUTI (wajib, sudah ada di template)**: setelah punchline, layar meredup, muncul "KISAH NYATA BERIKUTNYA / jangan sampai ketinggalan!", tombol merah IKUTI + lonceng diklik kursor lalu menjadi DIIKUTI, dan ajakan "Tulis di komentar: kisah siapa yang mau dibahas?". Teks diatur di `END_CTA`. Untuk versi YouTube ganti tombol jadi SUBSCRIBE. Maksimal 2,5 detik supaya retensi tidak turun. Contoh: `contoh/contoh-endcard.png`.
 - Efek suara minimal: whoosh saat kamera pindah jauh, tik saat negara menyala (vol 0.12), splash untuk renang/laut, ding di statistik akhir.
 
 ## 6. Foto tokoh
